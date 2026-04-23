@@ -1,0 +1,13 @@
+.env
+backend/.env
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+# Large data files
+backend/ml/data/*.csv
+backend/ml/data/transactions.csv
+*.csv
+backend/ml/model.pkl
